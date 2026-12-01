@@ -69,7 +69,7 @@ ORDER BY region, pct_receita_regiao DESC;
    ```
 2. Crie o banco e carregue os dados de `data/ecommerce_sales.csv` .
 3. Execute os arquivos da pasta `sql/` .
-4. Os scripts em `scripts/database_sales.db e importar.py` ligam com o banco de dados.
+4. O banco `scripts/database_sales.db` já vem pronto; `scripts/importar.py` recria o banco a partir do CSV.
 5. Abra o relatório no Power BI pelo link acima.
 
 ## Estrutura do repositório
@@ -85,7 +85,7 @@ ORDER BY region, pct_receita_regiao DESC;
 
 ## Tecnologias
 
-- **SQL** (core): consultas, junções e agregações
+- **SQL** (core): consultas, agregações e funções de janela (`SUM() OVER (PARTITION BY ...)`)
 - **Power BI**: dashboard de 3 páginas (Visão Geral/Vendas, Clientes e Logística)
 - **Python**: scripts de automação
 
