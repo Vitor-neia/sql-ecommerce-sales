@@ -67,10 +67,15 @@ ORDER BY region, pct_receita_regiao DESC;
    git clone https://github.com/Vitor-neia/sql-ecommerce-sales.git
    cd sql-ecommerce-sales
    ```
-2. Crie o banco e carregue os dados de `data/ecommerce_sales.csv` .
-3. Execute os arquivos da pasta `sql/` .
-4. O banco `scripts/database_sales.db` já vem pronto; `scripts/importar.py` recria o banco a partir do CSV.
-5. Abra o relatório no Power BI pelo link acima.
+2. Gere o banco SQLite a partir de `data/ecommerce_sales.csv` (o arquivo `.db` não fica no repositório):
+   ```bash
+   pip install pandas
+   cd scripts
+   python importar.py
+   ```
+   Isso cria `scripts/database_sales.db`.
+3. Execute os arquivos da pasta `sql/` nesse banco (por exemplo, no DB Browser for SQLite).
+4. Abra o relatório no Power BI pelo link acima.
 
 ## Estrutura do repositório
 
