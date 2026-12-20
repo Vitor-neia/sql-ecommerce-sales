@@ -4,6 +4,8 @@
 
 Projeto de análise de negócios com **SQL** sobre uma base de vendas de e-commerce. As consultas calculam as métricas, e um dashboard em **Power BI** apresenta os resultados para apoiar decisões.
 
+> **Sobre os dados:** base sintética (fictícia) do Kaggle, usada para praticar SQL e Power BI. Os resultados não representam uma operação real, e a base não informa a moeda dos valores.
+
 ## Dashboard 
 
 **Visão Geral / Vendas**
@@ -27,11 +29,11 @@ Projeto de análise de negócios com **SQL** sobre uma base de vendas de e-comme
 
 ## Principais insights
 
-- **Receita concentrada em duas categorias:** Eletrônicos (R$ 1,83 Mi) e Roupas (R$ 1,53 Mi) somam cerca de dois terços do faturamento (≈ R$ 5,1 Mi no total), seguidas por Home (R$ 0,98 Mi) e Beauty (R$ 0,77 Mi).
-- **Ticket médio por região:** Beauty teve a maior receita média em West e South (R$ 1,11 mil), enquanto Clothing teve a menor em South (R$ 0,95 mil).
+- **Receita concentrada em duas categorias:** Eletrônicos (1,83 Mi) e Roupas (1,53 Mi) somam cerca de dois terços do faturamento (≈ 5,1 Mi no total), seguidas por Home (0,98 Mi) e Beauty (0,77 Mi).
+- **Ticket médio por região:** Beauty teve a maior receita média em West e South (1,11 mil), enquanto Clothing teve a menor em South (0,95 mil).
 - **Pagamento:** o cartão é o principal meio em todas as regiões (≈ 46% da receita). O pagamento na entrega (COD) representa mais de um terço, com maior peso em East (37,3%).
-- **Clientes:** o maior cliente (ID 1663) gerou **R$ 17,68 mil em 14 pedidos**. Os 10 clientes que mais gastaram somam R$ 148,6 mil, apenas **2,9% do faturamento**: a receita é pulverizada, sem dependência de poucos clientes. A base tem 989 clientes, com média de 5 pedidos cada.
-- **Ticket médio:** R$ 1.021,96 por pedido.
+- **Clientes:** o maior cliente (ID 1663) gerou **17,68 mil em 14 pedidos**. Os 10 clientes que mais gastaram somam 148,6 mil, apenas **2,9% do faturamento**: a receita é pulverizada, sem dependência de poucos clientes. A base tem 989 clientes, com média de 5 pedidos cada.
+- **Ticket médio:** 1.021,96 por pedido.
 - **Logística:** o prazo médio fica em torno de **6 dias em todas as regiões** (de 6,08 a 6,17). O maior valor por combinação é Beauty em North (6,32 dias), uma diferença pequena frente à média, que sugere acompanhar a rota e não indica um gargalo grave.
 - **Satisfação:** a nota média ficou estável, entre **2,89 e 3,07** (escala de 1 a 5) para entregas de 1 a 11 dias. As maiores notas foram em entregas de 4 dias (3,07) e 5 dias (3,04), mas a correlação entre prazo e nota é praticamente nula (≈ -0,02). Nesta base, o prazo não explica a satisfação.
 
@@ -90,7 +92,7 @@ ORDER BY region, pct_receita_regiao DESC;
 
 ## Tecnologias
 
-- **SQL** (core): consultas, agregações e funções de janela (`SUM() OVER (PARTITION BY ...)`)
+- **SQL** (core): consultas com agregações (`GROUP BY`, `SUM`, `AVG`, `COUNT`)
 - **Power BI**: dashboard de 3 páginas (Visão Geral/Vendas, Clientes e Logística)
 - **Python**: scripts de automação
 
