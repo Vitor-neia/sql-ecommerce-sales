@@ -1,4 +1,4 @@
-# Banco SQLite gerado por scripts/importar.py
+# Banco SQLite gerado por scripts/criar_banco.py
 *.db
 
 # Python e Jupyter
