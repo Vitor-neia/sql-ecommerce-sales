@@ -1,0 +1,4 @@
+faixa_prazo,pedidos,nota_media,notas_baixas_pct,correlacao_prazo_nota
+1) até 3 dias,1274,2.95,27.6,-0.018
+2) 4 a 7 dias,1843,3.03,25.3,-0.018
+3) 8 dias ou mais,1883,2.94,27.9,-0.018

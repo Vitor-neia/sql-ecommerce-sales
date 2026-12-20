@@ -1,0 +1,2 @@
+total_pedidos,total_clientes,primeira_data,ultima_data,dias_com_mais_de_um_pedido,menor_intervalo_dias,maior_intervalo_dias,receitas_divergentes,clientes_em_varias_regioes
+5000,989,2022-01-01,2035-09-09,0,1.0,1.0,0,914
